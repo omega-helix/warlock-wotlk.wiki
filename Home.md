@@ -113,7 +113,7 @@ Check out the [Addons and Macros Channel](https://discord.com/channels/253210018
 
 ### Sims
 
-[Wowsims Warlock Sim](https://wowsims.github.io/wotlk/warlock/){:target="_blank"}
+[Wowsims Warlock Sim](https://wowsims.github.io/wotlk/warlock/)
 
 ### Documents Guides and Other References
 
