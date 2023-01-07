@@ -32,6 +32,9 @@ Now that we're level 80, let's break down the specs and their end game roles.
 ### Pets
 
 ### Rotation
+
+### Best in Slot
+
 #
 ## Demonology
 
@@ -42,6 +45,9 @@ Now that we're level 80, let's break down the specs and their end game roles.
 ### Rotation
 
 ### Demonic Pact
+
+### Best in Slot
+
 #
 ## Destruction
 
@@ -51,8 +57,27 @@ Now that we're level 80, let's break down the specs and their end game roles.
 
 ### Rotation
 
+### Best in Slot
+
 #
 # FAQ
+<Details>
+<Summary> What's with all these acronyms and terms?</Summary>
+
+| Term | Expanded |
+| :-: | - |
+| DoT | Damage over Time |
+| Tick | One instance of damage from a DoT |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+</Details>
+
 <Details>
 <Summary> What is Snapshotting?</Summary>
 The content inside the question
@@ -94,15 +119,44 @@ The content inside the question
 </Details>
 
 #
-# Weakauras and Addons
-Check out the [Addons and Macros Channel](https://discord.com/channels/253210018697052162/1023864642390470746) in the [Classic Warlock Discord](www.discord.gg/classicwarlock) or the [Weakauras Discord](https://discord.com/invite/weakauras) for help!
+# Addons, Weakauras and Macros
+Check out the [Addons and Macros Channel](https://discord.com/channels/253210018697052162/1023864642390470746) in the [Classic Warlock Discord](www.discord.gg/classicwarlock) or the [Weakauras Discord](https://discord.com/invite/weakauras) for Weakauras help!
 
 ## Addons
 
 ## Weakauras
 
+## Macros
+
 #
 # Leveling Info
+
+## Short and Sweet
+You hate reading? Here's a short list
+
+**__Talents__**
+- Talent a starting goal of 21/11 (aka: SL/SL). 
+- **A fresh character could run 3/3 Supp** instead of 2/2 Agony
+- Continue to put points into Affliction on anything that "increases damage" 
++ UA / Pandemic (For Crit on Corruption)
++ Put 3 points into Demonic Aegis once you have Fel Armor (62+)
+
+**__Farm methods__**:
+- Maintain Soul Link, Fel Armor, Spellstone, maybe a flask
+1. Corr > CoA > Drain/Howl/UA as needed
+2. Corr > Hellfire
+
+**__Glyphs__** 
+1. Glyph of Life Tap 
+2. Siphon Life or Quick Decay*
+*depending on your gear having haste.
+
+**__Notes__** 
+> Eradication is good, you should probably take it.</br>
+> Especially if you have Quick Decay.
+
+> The talents are a generic skeleton, some points are flexible. </br>
+> The Demo tree is already as far as we need to go, but feel free to tweak the Aff tree if you read a talent you like better
 
 #
 # Resources and References
