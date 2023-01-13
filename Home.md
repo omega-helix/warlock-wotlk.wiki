@@ -47,7 +47,10 @@ Now that we're level 80, let's break down the specs and their end game roles.
 ### Demonic Pact
 
 ### Best in Slot
-
+<iframe
+  src="https://eightyupgrades.com/set/4xK1TdUJwmratvv3UmH1id"
+  style="width:100%; height:2000px;"
+></iframe>
 #
 ## Destruction
 
