@@ -15,10 +15,10 @@
 ## [Demonology](#demonology-1)
 > This is a desired specialization in a raid environment due to [Demonic Pact](#demonic-Pact) and it's respectable damage throughput.
 
-> Deals damage through the use of various fire and shadow damage spells, Metamorphosis, their felguard and reacting to proc effects.
+> Deals damage through the use of various fire and shadow damage spells, Metamorphosis, Felguard and reacting to proc effects.
 
 ## [Destruction](#destruction-1)
-> This is considered to be a PvP specialization for the most part, but does reasonably well in a raid environment.
+> This is considered to be a PvP specialization for the most part. It also does reasonably well and provides niche utility in a raid environment.
 
 > Deals damage through the use of fire damage spells and reacting to proc effects. 
 
