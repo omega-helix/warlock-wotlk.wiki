@@ -45,7 +45,7 @@ Now that we're level 80, let's break down the specs and their end game roles.
 ### Rotation
 
 ### Demonic Pact
-
+[![demo_sim_bis](https://user-images.githubusercontent.com/122179883/212367970-37838465-8717-48b7-980e-5a22b163783a.png)](https://eightyupgrades.com/set/4xK1TdUJwmratvv3UmH1id)
 ### Best in Slot
 [![demo_balanced](https://user-images.githubusercontent.com/122179883/212367329-a3ad6ba9-ab77-4930-893f-ec3b29795114.png)](https://eightyupgrades.com/set/c45P3b6S3K9VZ725dSCXbf)
 #
