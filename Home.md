@@ -153,7 +153,7 @@ You hate reading? Here's a short list
 
 **__Farm methods__**:
 - Maintain Soul Link![](https://cdn.discordapp.com/emojis/546753885285384243.webp?size=24&quality=lossless), Fel Armor, Spellstone, maybe a flask
-1. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> CoA ![](https://cdn.discordapp.com/emojis/513827392314146818.webp?size=24&quality=lossless)> Drain/Howl/UA![](https://cdn.discordapp.com/emojis/848575480545280050.webp?size=24&quality=lossless) as needed
+1. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> CoA ![](https://cdn.discordapp.com/emojis/513827392314146818.webp?size=24&quality=lossless)> Drain![](https://cdn.discordapp.com/emojis/1064239607874596975.webp?size=24&quality=lossless)![](https://cdn.discordapp.com/emojis/1064239305532379136.webp?size=24&quality=lossless)/Howl![](https://cdn.discordapp.com/emojis/1064239824954998885.webp?size=24&quality=lossless)/UA![](https://cdn.discordapp.com/emojis/848575480545280050.webp?size=24&quality=lossless) as needed
 2. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> Hellfire![](https://cdn.discordapp.com/emojis/522052386445852683.webp?size=24&quality=lossless)
 
 **__Glyphs__** 
