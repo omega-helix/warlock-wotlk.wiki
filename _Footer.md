@@ -1,1 +1,1 @@
-Compiled by Avidity on the Classic Warlock Discord
+Compiled by Avidity-Grobbulus on the Classic Warlock Discord
