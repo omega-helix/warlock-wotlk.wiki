@@ -157,6 +157,7 @@ You hate reading? Here's a short list
 2. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> Hellfire![](https://cdn.discordapp.com/emojis/522052386445852683.webp?size=24&quality=lossless)
 
 **__Glyphs__** 
+
 1.[![](https://cdn.discordapp.com/emojis/502483513941950482.webp?size=24&quality=lossless "Glyph of Life Tap")](https://www.wowhead.com/wotlk/item=45785/glyph-of-life-tap)
 
 2. [![](https://cdn.discordapp.com/emojis/638397324049121329.webp?size=24&quality=lossless "Glyph of Siphon Life")](https://www.wowhead.com/wotlk/spell=57273/glyph-of-siphon-life) or [![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless "Glyph of Quick Decay")](https://www.wowhead.com/wotlk/item=50077/glyph-of-quick-decay)
