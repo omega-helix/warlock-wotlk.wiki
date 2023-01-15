@@ -12,6 +12,8 @@ Here's a short guide. All icons are links
 - Continue to put points into the Affliction tree on anything that "increases damage" 
 - ![](https://cdn.discordapp.com/emojis/848575480545280050.webp?size=24&quality=lossless "Unstable Affliction") / ![](https://cdn.discordapp.com/emojis/1064247316380385290.webp?size=24&quality=lossless "Pandemic") for Crit on ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless "Corruption")
 - Put 3 points into Demonic Aegis in the Demonology Tree once you have ![](https://cdn.discordapp.com/emojis/1064242730231922688.webp?size=24&quality=lossless "Fel Armor") (62+)
+- ![](https://cdn.discordapp.com/emojis/1064258442375729222.webp?size=24&quality=lossless "Eradication") is good, you should probably take it.</br>
+> Especially if you have [![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless "Glyph of Quick Decay")](https://www.wowhead.com/wotlk/item=50077/glyph-of-quick-decay).
 
 Example template: 
 
@@ -34,8 +36,7 @@ There's two main methods depending on your gear and enemy difficulty:
 *depending on your gear having haste.
 
 **__Notes__** 
-> ![](https://cdn.discordapp.com/emojis/1064258442375729222.webp?size=96&quality=lossless "Eradication") is good, you should probably take it.</br>
-> Especially if you have Quick Decay.
+> 
 
 > The talents are a generic skeleton, some points are flexible. </br>
 > The Demo tree is already as far as we need to go, but feel free to tweak the Aff tree if you read a talent you like better
