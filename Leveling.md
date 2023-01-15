@@ -1,4 +1,4 @@
-## [Back to the Main Page]()
+## [Back to the Main Page](https://github.com/omega-helix/warlock-wotlk/wiki)
 # Leveling Info
 
 ## Short and Sweet
