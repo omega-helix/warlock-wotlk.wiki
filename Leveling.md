@@ -1,4 +1,4 @@
-## [Back to the Main Page](wiki)
+## [Back to the Main Page]()
 # Leveling Info
 
 ## Short and Sweet
