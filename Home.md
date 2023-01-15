@@ -146,10 +146,10 @@ You hate reading? Here's a short list. All icons are links
 
 **__Talents__**
 - Talent a starting goal of 21/11 (aka: SL/SL). 
-- **A fresh character could run 3/3 Supp** instead of 2/2 Agony
+- **A fresh character could run 3/3 ![](https://cdn.discordapp.com/emojis/1064246614677536788.webp?size=24&quality=lossless "Suppression")** instead of 2/2 ![](https://cdn.discordapp.com/emojis/513827392314146818.webp?size=24&quality=lossless "Curse of Agony")
 - Continue to put points into Affliction on anything that "increases damage" 
-+ UA / Pandemic (For Crit on Corruption)
-+ Put 3 points into Demonic Aegis once you have Fel Armor (62+)
++ ![](https://cdn.discordapp.com/emojis/848575480545280050.webp?size=24&quality=lossless "Unstable Affliction") / Pandemic (For Crit on ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless "Corruption"))
++ Put 3 points into Demonic Aegis once you have ![](https://cdn.discordapp.com/emojis/1064242730231922688.webp?size=24&quality=lossless "Fel Armor") (62+)
 
 Example template: 
 
