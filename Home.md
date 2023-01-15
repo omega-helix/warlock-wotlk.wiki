@@ -1,5 +1,5 @@
 # WOTLK PvE Warlock Tips
-### New to Warlock? Check out [Leveling Info](Leveling-Info) to zoom into the endgame!
+### New to Warlock? Check out [Leveling Info](Leveling) to zoom into the endgame!
 
 ### Ready to raid? Check out the [Spec Breadown](#spec-breakdown) to get ready to raid!
 
