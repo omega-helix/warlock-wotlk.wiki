@@ -34,7 +34,7 @@ There's two main methods depending on your gear and enemy difficulty:
 *depending on your gear having haste.
 
 **__Notes__** 
-> Eradication is good, you should probably take it.</br>
+> ![](https://cdn.discordapp.com/emojis/1064258442375729222.webp?size=96&quality=lossless "Eradication") is good, you should probably take it.</br>
 > Especially if you have Quick Decay.
 
 > The talents are a generic skeleton, some points are flexible. </br>
