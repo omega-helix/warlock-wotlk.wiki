@@ -142,7 +142,7 @@ Check out the [Addons and Macros Channel](https://discord.com/channels/253210018
 # Leveling Info
 
 ## Short and Sweet
-You hate reading? Here's a short list. All icons are links
+You hate reading as much as I hate writing? Here's a short list. All icons are links
 
 **__Talents__**
 
