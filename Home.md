@@ -152,7 +152,8 @@ You hate reading? Here's a short list. All icons are links
 + Put 3 points into Demonic Aegis once you have Fel Armor (62+)
 
 Example template: 
-![](https://cdn.discordapp.com/attachments/987451811524923443/1036792142300979210/unknown.png)
+
+[![](https://cdn.discordapp.com/attachments/987451811524923443/1036792142300979210/unknown.png "Eighty Upgrades Talent Template")](https://eightyupgrades.com/talents/warlock/0ACbFGIKMO1DCGffI?g=0qx1b)
 
 **__Farm methods__**:
 - Maintain ![](https://cdn.discordapp.com/emojis/546753885285384243.webp?size=24&quality=lossless "Soul Link"), ![](https://cdn.discordapp.com/emojis/1064242730231922688.webp?size=24&quality=lossless "Fel Armor"), ![](https://cdn.discordapp.com/emojis/1064242959639388330.webp?size=24&quality=lossless "Spellstone"), ![](https://cdn.discordapp.com/emojis/1064243153663692810.webp?size=24&quality=lossless "Flask of Pure Death")
