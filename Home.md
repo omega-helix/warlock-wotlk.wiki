@@ -38,7 +38,9 @@ Now that we're level 80, let's break down the specs and their end game roles.
 #
 ## Demonology
 
-### Spells
+### Talents
+
+[![Demo Talents](https://user-images.githubusercontent.com/122179883/212562195-9aa634c3-2e4a-466e-bdc7-cffaaa39a91a.png)](https://eightyupgrades.com/talents/warlock/1CDGffIJKmLNOfQPSTVUXYz47A1zww2BAH?g=0hsq1b)
 
 ### Pets
 
