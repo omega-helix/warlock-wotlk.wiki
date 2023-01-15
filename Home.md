@@ -142,7 +142,7 @@ Check out the [Addons and Macros Channel](https://discord.com/channels/253210018
 # Leveling Info
 
 ## Short and Sweet
-You hate reading? Here's a short list
+You hate reading? Here's a short list. All icons are links
 
 **__Talents__**
 - Talent a starting goal of 21/11 (aka: SL/SL). 
