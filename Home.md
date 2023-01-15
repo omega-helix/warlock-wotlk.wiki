@@ -93,6 +93,8 @@ Now that we're level 80, let's break down the specs and their end game roles.
 
 [![](https://media.discordapp.net/attachments/926039386389377034/1036045297547218944/unknown.png?width=1728&height=781)](https://media.discordapp.net/attachments/926039386389377034/1036045297547218944/unknown.png?width=1440&height=651)
 
+Image courtesy of the [Classic Warlock Discord](www.discord.gg/classicwarlock)
+
 </Details>
 
 <Details>
