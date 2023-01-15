@@ -1,1 +1,1 @@
-Created by Avidity
+Compiled by Avidity on the Classic Warlock Discord
