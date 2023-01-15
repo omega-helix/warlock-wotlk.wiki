@@ -145,7 +145,7 @@ Check out the [Addons and Macros Channel](https://discord.com/channels/253210018
 You hate reading? Here's a short list. All icons are links
 
 **__Talents__**
-- Talent a starting goal of 21/11 (aka: SL [![](https://cdn.discordapp.com/emojis/638397324049121329.webp?size=24&quality=lossless "Siphon Life")](https://www.wowhead.com/wotlk/spell=57273/glyph-of-siphon-life)/SL ![](https://cdn.discordapp.com/emojis/546753885285384243.webp?size=24&quality=lossless "Soul Link")). 
+- Talent a starting goal of 21/11 aka: SL [![](https://cdn.discordapp.com/emojis/638397324049121329.webp?size=24&quality=lossless "Siphon Life")](https://www.wowhead.com/wotlk/spell=57273/glyph-of-siphon-life)/SL ![](https://cdn.discordapp.com/emojis/546753885285384243.webp?size=24&quality=lossless "Soul Link"). 
 - **A fresh character could run 3/3 ![](https://cdn.discordapp.com/emojis/1064246614677536788.webp?size=24&quality=lossless "Suppression")** instead of 2/2 ![](https://cdn.discordapp.com/emojis/513827392314146818.webp?size=24&quality=lossless "Curse of Agony")
 - Continue to put points into Affliction on anything that "increases damage" 
 + ![](https://cdn.discordapp.com/emojis/848575480545280050.webp?size=24&quality=lossless "Unstable Affliction") / Pandemic (For Crit on ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless "Corruption"))
