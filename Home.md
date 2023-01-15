@@ -152,13 +152,13 @@ You hate reading? Here's a short list
 + Put 3 points into Demonic Aegis once you have Fel Armor (62+)
 
 **__Farm methods__**:
-- Maintain Soul Link, Fel Armor, Spellstone, maybe a flask
-1. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> CoA > Drain/Howl/UA as needed
-2. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> Hellfire
+- Maintain Soul Link![](https://cdn.discordapp.com/emojis/546753885285384243.webp?size=24&quality=lossless), Fel Armor, Spellstone, maybe a flask
+1. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> CoA > Drain/Howl/UA![](https://cdn.discordapp.com/emojis/848575480545280050.webp?size=24&quality=lossless) as needed
+2. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> Hellfire![](https://cdn.discordapp.com/emojis/522052386445852683.webp?size=24&quality=lossless)
 
 **__Glyphs__** 
-1. Glyph of Life Tap 
-2. Siphon Life or Quick Decay*
+1. Glyph of Life Tap ![](https://cdn.discordapp.com/emojis/502483513941950482.webp?size=24&quality=lossless)
+2. Siphon Life![](https://cdn.discordapp.com/emojis/638397324049121329.webp?size=24&quality=lossless) or Quick Decay ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)*
 *depending on your gear having haste.
 
 **__Notes__** 
