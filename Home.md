@@ -157,7 +157,7 @@ You hate reading? Here's a short list
 2. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)> Hellfire![](https://cdn.discordapp.com/emojis/522052386445852683.webp?size=24&quality=lossless)
 
 **__Glyphs__** 
-1. Glyph of Life Tap ![](https://cdn.discordapp.com/emojis/502483513941950482.webp?size=24&quality=lossless)
+1.![](https://cdn.discordapp.com/emojis/502483513941950482.webp?size=24&quality=lossless "Glyph of Life Tap")
 2. Siphon Life![](https://cdn.discordapp.com/emojis/638397324049121329.webp?size=24&quality=lossless) or Quick Decay ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=24&quality=lossless)*
 *depending on your gear having haste.
 
