@@ -153,8 +153,8 @@ You hate reading? Here's a short list
 
 **__Farm methods__**:
 - Maintain Soul Link, Fel Armor, Spellstone, maybe a flask
-1. Corr > CoA > Drain/Howl/UA as needed
-2. Corr > Hellfire
+1. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=96&quality=lossless)> CoA > Drain/Howl/UA as needed
+2. Corr ![](https://cdn.discordapp.com/emojis/511575987419611136.webp?size=96&quality=lossless)> Hellfire
 
 **__Glyphs__** 
 1. Glyph of Life Tap 
