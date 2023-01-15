@@ -1,7 +1,7 @@
 ## [Back to the Main Page](https://github.com/omega-helix/warlock-wotlk/wiki)
 
 ## Short and Sweet
-You hate reading as much as I hate writing? Here's a short list. All icons are links
+You hate reading as much as I hate writing? Here's a short guide. All icons are links
 
 **__Talents__**
 
