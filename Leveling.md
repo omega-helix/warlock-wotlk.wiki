@@ -2,6 +2,7 @@
 
 ## Short and Sweet
 You hate reading as much as I hate writing? Want the tl;dr before jumping into the game?
+
 Here's a short guide. All icons are links
 
 **__Talents__**
